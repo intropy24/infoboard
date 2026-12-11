@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T14:17+00:00",
- "checked": "10.12.2026 17:17",
+ "generated_at": "2026-12-11T14:53+00:00",
+ "checked": "11.12.2026 17:53",
  "min_sim": 80.0,
  "jplag": "6.3.0",
  "failed": 0,
@@ -143,6 +143,13 @@
      "lab": "lab-01"
     },
     {
+     "a": "Negati8",
+     "b": "Mauser-28",
+     "avg": 5.9,
+     "max": 6.9,
+     "lab": "lab-01"
+    },
+    {
      "a": "neEclipsepahaet",
      "b": "S0meb0dyQwQ",
      "avg": 5.8,
@@ -161,13 +168,6 @@
      "b": "S0meb0dyQwQ",
      "avg": 5.7,
      "max": 6.8,
-     "lab": "lab-01"
-    },
-    {
-     "a": "Negati8",
-     "b": "Mauser-28",
-     "avg": 5.7,
-     "max": 6.9,
      "lab": "lab-01"
     },
     {
@@ -276,6 +276,13 @@
      "lab": "lab-01"
     },
     {
+     "a": "sivct",
+     "b": "Mauser-28",
+     "avg": 4.2,
+     "max": 8.1,
+     "lab": "lab-01"
+    },
+    {
      "a": "asdd1331",
      "b": "s4pphireee",
      "avg": 4.2,
@@ -294,13 +301,6 @@
      "b": "s4pphireee",
      "avg": 4.0,
      "max": 7.2,
-     "lab": "lab-01"
-    },
-    {
-     "a": "sivct",
-     "b": "Mauser-28",
-     "avg": 4.0,
-     "max": 8.1,
      "lab": "lab-01"
     },
     {
@@ -465,16 +465,16 @@
      "lab": "lab-01"
     },
     {
-     "a": "Negati8",
-     "b": "s4pphireee",
+     "a": "rnat200",
+     "b": "Mauser-28",
      "avg": 2.7,
      "max": 3.0,
      "lab": "lab-01"
     },
     {
-     "a": "rnat200",
-     "b": "Mauser-28",
-     "avg": 2.6,
+     "a": "Negati8",
+     "b": "s4pphireee",
+     "avg": 2.7,
      "max": 3.0,
      "lab": "lab-01"
     },
@@ -486,17 +486,17 @@
      "lab": "lab-01"
     },
     {
+     "a": "Mauser-28",
+     "b": "S0meb0dyQwQ",
+     "avg": 2.5,
+     "max": 5.7,
+     "lab": "lab-01"
+    },
+    {
      "a": "noktoskazal2",
      "b": "Alexandratrues",
      "avg": 2.5,
      "max": 5.2,
-     "lab": "lab-01"
-    },
-    {
-     "a": "Mauser-28",
-     "b": "S0meb0dyQwQ",
-     "avg": 2.5,
-     "max": 5.3,
      "lab": "lab-01"
     },
     {
@@ -662,16 +662,9 @@
     },
     {
      "a": "Mauser-28",
-     "b": "tr-lgtm",
-     "avg": 1.9,
-     "max": 2.8,
-     "lab": "lab-01"
-    },
-    {
-     "a": "Mauser-28",
      "b": "Alexandratrues",
      "avg": 1.9,
-     "max": 3.4,
+     "max": 3.6,
      "lab": "lab-01"
     },
     {
@@ -787,6 +780,13 @@
      "lab": "lab-01"
     },
     {
+     "a": "Mauser-28",
+     "b": "tr-lgtm",
+     "avg": 1.5,
+     "max": 2.3,
+     "lab": "lab-01"
+    },
+    {
      "a": "IskanderAndreevich",
      "b": "Negati8",
      "avg": 1.4,
@@ -845,14 +845,14 @@
     {
      "a": "noktoskazal2",
      "b": "Mauser-28",
-     "avg": 1.1,
+     "avg": 1.2,
      "max": 1.2,
      "lab": "lab-01"
     },
     {
      "a": "1ZV1",
      "b": "Mauser-28",
-     "avg": 1.1,
+     "avg": 1.2,
      "max": 1.3,
      "lab": "lab-01"
     },
@@ -920,6 +920,13 @@
      "lab": "lab-01"
     },
     {
+     "a": "s4pphireee",
+     "b": "Mauser-28",
+     "avg": 1.0,
+     "max": 1.0,
+     "lab": "lab-01"
+    },
+    {
      "a": "IskanderAndreevich",
      "b": "neEclipsepahaet",
      "avg": 1.0,
@@ -938,13 +945,6 @@
      "b": "neEclipsepahaet",
      "avg": 0.9,
      "max": 3.0,
-     "lab": "lab-01"
-    },
-    {
-     "a": "s4pphireee",
-     "b": "Mauser-28",
-     "avg": 0.9,
-     "max": 1.0,
      "lab": "lab-01"
     },
     {
@@ -976,17 +976,17 @@
      "lab": "lab-01"
     },
     {
+     "a": "Mauser-28",
+     "b": "Ksenia753726",
+     "avg": 0.9,
+     "max": 1.5,
+     "lab": "lab-01"
+    },
+    {
      "a": "VityaRolex",
      "b": "zxczhulik",
      "avg": 0.8,
      "max": 2.8,
-     "lab": "lab-01"
-    },
-    {
-     "a": "Mauser-28",
-     "b": "Ksenia753726",
-     "avg": 0.8,
-     "max": 1.4,
      "lab": "lab-01"
     },
     {
@@ -1018,6 +1018,13 @@
      "lab": "lab-01"
     },
     {
+     "a": "Mauser-28",
+     "b": "neEclipsepahaet",
+     "avg": 0.8,
+     "max": 1.5,
+     "lab": "lab-01"
+    },
+    {
      "a": "VityaRolex",
      "b": "Uliana-crypto",
      "avg": 0.8,
@@ -1029,20 +1036,6 @@
      "b": "S0meb0dyQwQ",
      "avg": 0.8,
      "max": 12.3,
-     "lab": "lab-01"
-    },
-    {
-     "a": "Mauser-28",
-     "b": "neEclipsepahaet",
-     "avg": 0.8,
-     "max": 1.4,
-     "lab": "lab-01"
-    },
-    {
-     "a": "Mauser-28",
-     "b": "Uliana-crypto",
-     "avg": 0.7,
-     "max": 1.3,
      "lab": "lab-01"
     },
     {
@@ -1127,6 +1120,13 @@
      "b": "zxczhulik",
      "avg": 0.4,
      "max": 1.4,
+     "lab": "lab-01"
+    },
+    {
+     "a": "Mauser-28",
+     "b": "Uliana-crypto",
+     "avg": 0.3,
+     "max": 0.7,
      "lab": "lab-01"
     },
     {
