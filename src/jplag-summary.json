@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T13:51+00:00",
- "checked": "14.12.2026 16:51",
+ "generated_at": "2026-12-15T19:25+00:00",
+ "checked": "15.12.2026 22:25",
  "min_sim": 80.0,
  "jplag": "6.3.0",
  "failed": 0,
@@ -1344,7 +1344,7 @@
   },
   {
    "lab": "lab-02",
-   "n": 13,
+   "n": 14,
    "pairs": [
     {
      "a": "S0meb0dyQwQ",
@@ -1389,6 +1389,20 @@
      "lab": "lab-02"
     },
     {
+     "a": "noktoskazal2",
+     "b": "zxczhulik",
+     "avg": 7.0,
+     "max": 8.2,
+     "lab": "lab-02"
+    },
+    {
+     "a": "noktoskazal2",
+     "b": "IskanderAndreevich",
+     "avg": 6.3,
+     "max": 8.8,
+     "lab": "lab-02"
+    },
+    {
      "a": "Moysha228",
      "b": "Uliana-crypto",
      "avg": 6.3,
@@ -1407,6 +1421,13 @@
      "b": "Mauser-28",
      "avg": 2.2,
      "max": 9.4,
+     "lab": "lab-02"
+    },
+    {
+     "a": "noktoskazal2",
+     "b": "Mauser-28",
+     "avg": 1.3,
+     "max": 9.5,
      "lab": "lab-02"
     },
     {
@@ -1456,6 +1477,13 @@
      "b": "Uliana-crypto",
      "avg": 0.4,
      "max": 10.9,
+     "lab": "lab-02"
+    },
+    {
+     "a": "noktoskazal2",
+     "b": "Uliana-crypto",
+     "avg": 0.4,
+     "max": 8.8,
      "lab": "lab-02"
     },
     {
@@ -1537,6 +1565,13 @@
     },
     {
      "a": "asdd1331",
+     "b": "noktoskazal2",
+     "avg": 0.0,
+     "max": 0.0,
+     "lab": "lab-02"
+    },
+    {
+     "a": "asdd1331",
      "b": "Mauser-28",
      "avg": 0.0,
      "max": 0.0,
@@ -1600,6 +1635,13 @@
     },
     {
      "a": "S0meb0dyQwQ",
+     "b": "noktoskazal2",
+     "avg": 0.0,
+     "max": 0.0,
+     "lab": "lab-02"
+    },
+    {
+     "a": "S0meb0dyQwQ",
      "b": "Mauser-28",
      "avg": 0.0,
      "max": 0.0,
@@ -1629,6 +1671,13 @@
     {
      "a": "Alexandratrues",
      "b": "s4pphireee",
+     "avg": 0.0,
+     "max": 0.0,
+     "lab": "lab-02"
+    },
+    {
+     "a": "s4pphireee",
+     "b": "noktoskazal2",
      "avg": 0.0,
      "max": 0.0,
      "lab": "lab-02"
@@ -1678,6 +1727,13 @@
     {
      "a": "Alexandratrues",
      "b": "tr-lgtm",
+     "avg": 0.0,
+     "max": 0.0,
+     "lab": "lab-02"
+    },
+    {
+     "a": "tr-lgtm",
+     "b": "noktoskazal2",
      "avg": 0.0,
      "max": 0.0,
      "lab": "lab-02"
@@ -1719,6 +1775,13 @@
     },
     {
      "a": "Dzianef",
+     "b": "noktoskazal2",
+     "avg": 0.0,
+     "max": 0.0,
+     "lab": "lab-02"
+    },
+    {
+     "a": "Dzianef",
      "b": "Mauser-28",
      "avg": 0.0,
      "max": 0.0,
@@ -1761,6 +1824,13 @@
     },
     {
      "a": "VityaRolex",
+     "b": "noktoskazal2",
+     "avg": 0.0,
+     "max": 0.0,
+     "lab": "lab-02"
+    },
+    {
+     "a": "VityaRolex",
      "b": "Mauser-28",
      "avg": 0.0,
      "max": 0.0,
@@ -1788,6 +1858,13 @@
      "lab": "lab-02"
     },
     {
+     "a": "noktoskazal2",
+     "b": "Moysha228",
+     "avg": 0.0,
+     "max": 0.0,
+     "lab": "lab-02"
+    },
+    {
      "a": "Mauser-28",
      "b": "Moysha228",
      "avg": 0.0,
@@ -1797,6 +1874,13 @@
     {
      "a": "Alexandratrues",
      "b": "IskanderAndreevich",
+     "avg": 0.0,
+     "max": 0.0,
+     "lab": "lab-02"
+    },
+    {
+     "a": "Alexandratrues",
+     "b": "noktoskazal2",
      "avg": 0.0,
      "max": 0.0,
      "lab": "lab-02"
