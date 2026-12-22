@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T05:17+00:00",
- "checked": "21.12.2026 08:17",
+ "generated_at": "2026-12-22T06:32+00:00",
+ "checked": "22.12.2026 09:32",
  "min_sim": 80.0,
  "jplag": "6.3.0",
  "failed": 0,
@@ -1214,6 +1214,13 @@
    "n": 20,
    "pairs": [
     {
+     "a": "Negati8",
+     "b": "Mauser-28",
+     "avg": 53.8,
+     "max": 54.6,
+     "lab": "lab-02"
+    },
+    {
      "a": "VityaRolex",
      "b": "rnat200",
      "avg": 25.5,
@@ -1242,13 +1249,6 @@
      "lab": "lab-02"
     },
     {
-     "a": "Dzianef",
-     "b": "s4pphireee",
-     "avg": 18.4,
-     "max": 46.7,
-     "lab": "lab-02"
-    },
-    {
      "a": "VityaRolex",
      "b": "Alexandratrues",
      "avg": 18.3,
@@ -1260,6 +1260,13 @@
      "b": "abrikossik",
      "avg": 18.1,
      "max": 22.1,
+     "lab": "lab-02"
+    },
+    {
+     "a": "rnat200",
+     "b": "Mauser-28",
+     "avg": 18.1,
+     "max": 20.6,
      "lab": "lab-02"
     },
     {
@@ -1284,13 +1291,6 @@
      "lab": "lab-02"
     },
     {
-     "a": "Negati8",
-     "b": "Mauser-28",
-     "avg": 17.4,
-     "max": 54.6,
-     "lab": "lab-02"
-    },
-    {
      "a": "VityaRolex",
      "b": "noktoskazal2",
      "avg": 17.0,
@@ -1302,6 +1302,13 @@
      "b": "abrikossik",
      "avg": 16.9,
      "max": 18.6,
+     "lab": "lab-02"
+    },
+    {
+     "a": "VityaRolex",
+     "b": "Mauser-28",
+     "avg": 16.8,
+     "max": 23.4,
      "lab": "lab-02"
     },
     {
@@ -1361,6 +1368,13 @@
      "lab": "lab-02"
     },
     {
+     "a": "abrikossik",
+     "b": "Mauser-28",
+     "avg": 11.8,
+     "max": 14.7,
+     "lab": "lab-02"
+    },
+    {
      "a": "1ZV1",
      "b": "noktoskazal2",
      "avg": 11.0,
@@ -1382,6 +1396,13 @@
      "lab": "lab-02"
     },
     {
+     "a": "IskanderAndreevich",
+     "b": "Mauser-28",
+     "avg": 10.6,
+     "max": 13.4,
+     "lab": "lab-02"
+    },
+    {
      "a": "VityaRolex",
      "b": "IskanderAndreevich",
      "avg": 10.4,
@@ -1396,17 +1417,17 @@
      "lab": "lab-02"
     },
     {
-     "a": "s4pphireee",
-     "b": "IskanderAndreevich",
-     "avg": 9.7,
-     "max": 15.6,
-     "lab": "lab-02"
-    },
-    {
      "a": "Negati8",
      "b": "neEclipsepahaet",
      "avg": 9.6,
      "max": 12.7,
+     "lab": "lab-02"
+    },
+    {
+     "a": "noktoskazal2",
+     "b": "Mauser-28",
+     "avg": 9.6,
+     "max": 12.0,
      "lab": "lab-02"
     },
     {
@@ -1466,6 +1487,13 @@
      "lab": "lab-02"
     },
     {
+     "a": "Dzianef",
+     "b": "s4pphireee",
+     "avg": 7.9,
+     "max": 46.7,
+     "lab": "lab-02"
+    },
+    {
      "a": "1ZV1",
      "b": "Alexandratrues",
      "avg": 7.7,
@@ -1487,6 +1515,13 @@
      "lab": "lab-02"
     },
     {
+     "a": "tr-lgtm",
+     "b": "Mauser-28",
+     "avg": 7.1,
+     "max": 8.4,
+     "lab": "lab-02"
+    },
+    {
      "a": "VityaRolex",
      "b": "tr-lgtm",
      "avg": 6.8,
@@ -1494,17 +1529,17 @@
      "lab": "lab-02"
     },
     {
-     "a": "Moysha228",
-     "b": "Uliana-crypto",
-     "avg": 6.6,
-     "max": 7.3,
+     "a": "IskanderAndreevich",
+     "b": "s4pphireee",
+     "avg": 6.4,
+     "max": 7.1,
      "lab": "lab-02"
     },
     {
-     "a": "s4pphireee",
-     "b": "1ZV1",
-     "avg": 6.1,
-     "max": 9.8,
+     "a": "Moysha228",
+     "b": "Uliana-crypto",
+     "avg": 6.4,
+     "max": 7.0,
      "lab": "lab-02"
     },
     {
@@ -1543,17 +1578,17 @@
      "lab": "lab-02"
     },
     {
+     "a": "Mauser-28",
+     "b": "neEclipsepahaet",
+     "avg": 5.6,
+     "max": 7.3,
+     "lab": "lab-02"
+    },
+    {
      "a": "1ZV1",
      "b": "S0meb0dyQwQ",
      "avg": 5.5,
      "max": 5.9,
-     "lab": "lab-02"
-    },
-    {
-     "a": "rnat200",
-     "b": "Mauser-28",
-     "avg": 5.5,
-     "max": 20.6,
      "lab": "lab-02"
     },
     {
@@ -1575,13 +1610,6 @@
      "b": "S0meb0dyQwQ",
      "avg": 4.7,
      "max": 6.2,
-     "lab": "lab-02"
-    },
-    {
-     "a": "VityaRolex",
-     "b": "Mauser-28",
-     "avg": 4.6,
-     "max": 23.4,
      "lab": "lab-02"
     },
     {
@@ -1620,9 +1648,23 @@
      "lab": "lab-02"
     },
     {
+     "a": "1ZV1",
+     "b": "s4pphireee",
+     "avg": 4.0,
+     "max": 4.5,
+     "lab": "lab-02"
+    },
+    {
      "a": "zxczhulik",
      "b": "Negati8",
      "avg": 4.0,
+     "max": 6.2,
+     "lab": "lab-02"
+    },
+    {
+     "a": "zxczhulik",
+     "b": "Mauser-28",
+     "avg": 3.9,
      "max": 6.2,
      "lab": "lab-02"
     },
@@ -1631,6 +1673,34 @@
      "b": "Negati8",
      "avg": 3.9,
      "max": 4.8,
+     "lab": "lab-02"
+    },
+    {
+     "a": "tr-lgtm",
+     "b": "s4pphireee",
+     "avg": 3.9,
+     "max": 4.1,
+     "lab": "lab-02"
+    },
+    {
+     "a": "s4pphireee",
+     "b": "neEclipsepahaet",
+     "avg": 3.9,
+     "max": 5.8,
+     "lab": "lab-02"
+    },
+    {
+     "a": "1ZV1",
+     "b": "Mauser-28",
+     "avg": 3.8,
+     "max": 4.8,
+     "lab": "lab-02"
+    },
+    {
+     "a": "s4pphireee",
+     "b": "Mauser-28",
+     "avg": 3.8,
+     "max": 4.3,
      "lab": "lab-02"
     },
     {
@@ -1648,24 +1718,17 @@
      "lab": "lab-02"
     },
     {
-     "a": "abrikossik",
-     "b": "Mauser-28",
-     "avg": 3.4,
-     "max": 14.7,
+     "a": "s4pphireee",
+     "b": "Negati8",
+     "avg": 3.6,
+     "max": 4.0,
      "lab": "lab-02"
     },
     {
-     "a": "sivct",
-     "b": "Mauser-28",
-     "avg": 3.4,
-     "max": 6.7,
-     "lab": "lab-02"
-    },
-    {
-     "a": "IskanderAndreevich",
+     "a": "Alexandratrues",
      "b": "Mauser-28",
      "avg": 3.0,
-     "max": 13.4,
+     "max": 3.1,
      "lab": "lab-02"
     },
     {
@@ -1690,13 +1753,6 @@
      "lab": "lab-02"
     },
     {
-     "a": "noktoskazal2",
-     "b": "Mauser-28",
-     "avg": 2.8,
-     "max": 12.0,
-     "lab": "lab-02"
-    },
-    {
      "a": "tr-lgtm",
      "b": "neEclipsepahaet",
      "avg": 2.7,
@@ -1718,6 +1774,13 @@
      "lab": "lab-02"
     },
     {
+     "a": "s4pphireee",
+     "b": "sivct",
+     "avg": 2.3,
+     "max": 3.7,
+     "lab": "lab-02"
+    },
+    {
      "a": "Ksenia753726",
      "b": "Moysha228",
      "avg": 2.2,
@@ -1732,20 +1795,6 @@
      "lab": "lab-02"
     },
     {
-     "a": "neEclipsepahaet",
-     "b": "Mauser-28",
-     "avg": 2.2,
-     "max": 4.5,
-     "lab": "lab-02"
-    },
-    {
-     "a": "tr-lgtm",
-     "b": "Mauser-28",
-     "avg": 2.1,
-     "max": 8.4,
-     "lab": "lab-02"
-    },
-    {
      "a": "1ZV1",
      "b": "Ksenia753726",
      "avg": 1.9,
@@ -1757,13 +1806,6 @@
      "b": "Ksenia753726",
      "avg": 1.9,
      "max": 7.3,
-     "lab": "lab-02"
-    },
-    {
-     "a": "Mauser-28",
-     "b": "Ksenia753726",
-     "avg": 1.9,
-     "max": 3.1,
      "lab": "lab-02"
     },
     {
@@ -1802,17 +1844,17 @@
      "lab": "lab-02"
     },
     {
-     "a": "VityaRolex",
-     "b": "Uliana-crypto",
-     "avg": 1.4,
-     "max": 17.7,
+     "a": "Mauser-28",
+     "b": "Ksenia753726",
+     "avg": 1.5,
+     "max": 9.4,
      "lab": "lab-02"
     },
     {
      "a": "tr-lgtm",
      "b": "Uliana-crypto",
-     "avg": 1.4,
-     "max": 13.9,
+     "avg": 1.2,
+     "max": 12.5,
      "lab": "lab-02"
     },
     {
@@ -1820,6 +1862,13 @@
      "b": "Ksenia753726",
      "avg": 1.2,
      "max": 9.6,
+     "lab": "lab-02"
+    },
+    {
+     "a": "VityaRolex",
+     "b": "Uliana-crypto",
+     "avg": 1.2,
+     "max": 15.2,
      "lab": "lab-02"
     },
     {
@@ -1832,8 +1881,8 @@
     {
      "a": "s4pphireee",
      "b": "Uliana-crypto",
-     "avg": 1.1,
-     "max": 26.2,
+     "avg": 1.2,
+     "max": 10.8,
      "lab": "lab-02"
     },
     {
@@ -1841,13 +1890,6 @@
      "b": "Uliana-crypto",
      "avg": 1.1,
      "max": 10.1,
-     "lab": "lab-02"
-    },
-    {
-     "a": "1ZV1",
-     "b": "Mauser-28",
-     "avg": 1.1,
-     "max": 4.8,
      "lab": "lab-02"
     },
     {
@@ -1872,17 +1914,17 @@
      "lab": "lab-02"
     },
     {
+     "a": "s4pphireee",
+     "b": "Ksenia753726",
+     "avg": 1.0,
+     "max": 8.0,
+     "lab": "lab-02"
+    },
+    {
      "a": "noktoskazal2",
      "b": "Uliana-crypto",
      "avg": 1.0,
      "max": 11.3,
-     "lab": "lab-02"
-    },
-    {
-     "a": "zxczhulik",
-     "b": "Mauser-28",
-     "avg": 1.0,
-     "max": 6.2,
      "lab": "lab-02"
     },
     {
@@ -1904,13 +1946,6 @@
      "b": "Moysha228",
      "avg": 1.0,
      "max": 12.8,
-     "lab": "lab-02"
-    },
-    {
-     "a": "1ZV1",
-     "b": "Uliana-crypto",
-     "avg": 1.0,
-     "max": 11.2,
      "lab": "lab-02"
     },
     {
@@ -1936,23 +1971,16 @@
     },
     {
      "a": "Alexandratrues",
-     "b": "Mauser-28",
-     "avg": 1.0,
-     "max": 3.1,
-     "lab": "lab-02"
-    },
-    {
-     "a": "Alexandratrues",
      "b": "Ksenia753726",
      "avg": 1.0,
      "max": 6.3,
      "lab": "lab-02"
     },
     {
-     "a": "Mauser-28",
+     "a": "1ZV1",
      "b": "Uliana-crypto",
-     "avg": 0.9,
-     "max": 1.7,
+     "avg": 0.8,
+     "max": 8.9,
      "lab": "lab-02"
     },
     {
@@ -1960,6 +1988,13 @@
      "b": "Uliana-crypto",
      "avg": 0.8,
      "max": 6.0,
+     "lab": "lab-02"
+    },
+    {
+     "a": "Mauser-28",
+     "b": "Uliana-crypto",
+     "avg": 0.8,
+     "max": 5.8,
      "lab": "lab-02"
     },
     {
@@ -2152,8 +2187,8 @@
      "lab": "lab-02"
     },
     {
-     "a": "s4pphireee",
-     "b": "abrikossik",
+     "a": "abrikossik",
+     "b": "s4pphireee",
      "avg": 0.0,
      "max": 0.0,
      "lab": "lab-02"
@@ -2173,8 +2208,8 @@
      "lab": "lab-02"
     },
     {
-     "a": "s4pphireee",
-     "b": "S0meb0dyQwQ",
+     "a": "S0meb0dyQwQ",
+     "b": "s4pphireee",
      "avg": 0.0,
      "max": 0.0,
      "lab": "lab-02"
@@ -2264,50 +2299,15 @@
      "lab": "lab-02"
     },
     {
-     "a": "s4pphireee",
-     "b": "sivct",
+     "a": "VityaRolex",
+     "b": "s4pphireee",
      "avg": 0.0,
      "max": 0.0,
      "lab": "lab-02"
     },
     {
-     "a": "s4pphireee",
-     "b": "tr-lgtm",
-     "avg": 0.0,
-     "max": 0.0,
-     "lab": "lab-02"
-    },
-    {
-     "a": "s4pphireee",
-     "b": "Negati8",
-     "avg": 0.0,
-     "max": 0.0,
-     "lab": "lab-02"
-    },
-    {
-     "a": "s4pphireee",
-     "b": "neEclipsepahaet",
-     "avg": 0.0,
-     "max": 0.0,
-     "lab": "lab-02"
-    },
-    {
-     "a": "s4pphireee",
-     "b": "Ksenia753726",
-     "avg": 0.0,
-     "max": 0.0,
-     "lab": "lab-02"
-    },
-    {
-     "a": "s4pphireee",
-     "b": "VityaRolex",
-     "avg": 0.0,
-     "max": 0.0,
-     "lab": "lab-02"
-    },
-    {
-     "a": "s4pphireee",
-     "b": "zxczhulik",
+     "a": "zxczhulik",
+     "b": "s4pphireee",
      "avg": 0.0,
      "max": 0.0,
      "lab": "lab-02"
@@ -2327,15 +2327,8 @@
      "lab": "lab-02"
     },
     {
-     "a": "s4pphireee",
-     "b": "noktoskazal2",
-     "avg": 0.0,
-     "max": 0.0,
-     "lab": "lab-02"
-    },
-    {
-     "a": "s4pphireee",
-     "b": "Mauser-28",
+     "a": "noktoskazal2",
+     "b": "s4pphireee",
      "avg": 0.0,
      "max": 0.0,
      "lab": "lab-02"
@@ -2419,6 +2412,13 @@
     },
     {
      "a": "noktoskazal2",
+     "b": "sivct",
+     "avg": 0.0,
+     "max": 0.0,
+     "lab": "lab-02"
+    },
+    {
+     "a": "Mauser-28",
      "b": "sivct",
      "avg": 0.0,
      "max": 0.0,
