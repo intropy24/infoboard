@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T12:10+00:00",
- "checked": "22.12.2026 15:10",
- "min_sim": 80.0,
+ "generated_at": "2026-12-22T12:16+00:00",
+ "checked": "22.12.2026 15:16",
+ "min_sim": 40.0,
  "jplag": "6.3.0",
  "failed": 0,
  "labs": [
@@ -2544,7 +2544,19 @@
      "lab": "lab-02"
     }
    ],
-   "shown": []
+   "shown": [
+    {
+     "a": "Negati8",
+     "b": "Mauser-28",
+     "avg": 53.8,
+     "max": 54.6,
+     "files": [
+      "client.py <-> client.py",
+      "formatter.py <-> formatter.py",
+      "main.py <-> api_main.py"
+     ]
+    }
+   ]
   },
   {
    "lab": "lab-03",
